@@ -21,7 +21,6 @@
 
 ## Contact
 - Email: **prem25.sorawit@gmail.com**
-- Phone: **(+66) 094-017-5289**
 - GitHub: **[*https://github.com/solicwe/*](https://github.com/solicwe)**
 
 ---
