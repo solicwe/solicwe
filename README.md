@@ -26,7 +26,7 @@ I work on applied machine learning and the software around it: the data pipeline
     <td width="50%" valign="top">
       <h3><a href="https://github.com/solicwe/Maintenance-ai-chatbot">Maintenance AI Chatbot</a></h3>
       <p><sub>Python · FastAPI · ChromaDB · RAG · 2026</sub></p>
-      <p>Built alone during a summer internship. A technician types an error code and gets the repair steps in Thai, with the manual page each step came from. The public demo runs on made-up sample data.</p>
+      <p>Built alone during a summer internship. A technician types an error code and gets the repair steps in Thai, with the manual pages it used. The public demo runs on made-up sample data.</p>
       <a href="https://solicwe.github.io/Maintenance-ai-chatbot/">Live demo</a> · <a href="https://github.com/solicwe/Maintenance-ai-chatbot">Source</a>
     </td>
   </tr>
@@ -44,13 +44,3 @@ I work on applied machine learning and the software around it: the data pipeline
 </table>
 
 Earlier: BrainFit, a cognitive-care app for people with Alzheimer's (UI/UX, React), and a [grade calculator](https://tede-c7e37.web.app).
-
-## Background
-
-- 2026 · Summer intern, software and IT (plant administration)
-- 2026 · Thammasat Startup 2026, participating team (SmartBrix)
-- 2027 (expected) · B.Eng. Computer Engineering, Srinakharinwirot University
-
-## Tools
-
-Python, TypeScript, C · XGBoost, scikit-learn, pandas, SHAP · FastAPI, React, Streamlit, Supabase · pytest, Vitest, GitHub Actions
