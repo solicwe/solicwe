@@ -37,7 +37,7 @@ I work on applied machine learning and the software around it: the data pipeline
     <td width="50%" valign="top">
       <h3><a href="https://github.com/solicwe/SmartBRIX">SmartBrix</a></h3>
       <p><sub>React · TypeScript · Supabase · Vitest · 2026</sub></p>
-      <p>Smart-farm app from Thammasat Startup 2026, where I was the AI developer on a team of five and wrote the whole app. It tracks fruit sweetness (Brix), forecasts the harvest grade and sells growing recipes in a small marketplace.</p>
+      <p>Smart-farm app from Thammasat Startup 2026, where I was the AI developer on a team of five. It tracks fruit sweetness (Brix), forecasts the harvest grade and sells growing recipes in a small marketplace.</p>
       <a href="https://solicwe.github.io/SmartBRIX/">Live demo</a> · <a href="https://github.com/solicwe/SmartBRIX">Source</a>
     </td>
   </tr>
