@@ -1,6 +1,6 @@
 # Sorawit Padungkul
 
-Computer Engineering student at Srinakharinwirot University, Bangkok, graduating in 2027.
+Computer Engineering student at Srinakharinwirot University (Ongkharak, Nakhon Nayok), graduating in 2027.
 I work on applied machine learning and the software around it: the data pipeline and the screen someone actually uses.
 
 [Portfolio](https://solicwe.github.io/PORTFOLIO/) · [Email](mailto:prem25.sorawit@gmail.com)
