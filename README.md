@@ -2,6 +2,7 @@
 
 Computer Engineering student at Srinakharinwirot University (Ongkharak, Nakhon Nayok), graduating in 2027.
 I work on applied machine learning and the software around it: the data pipeline and the screen someone actually uses.
+Looking for a Product Owner or Project Manager internship.
 
 [Portfolio](https://solicwe.github.io/PORTFOLIO/) · [Email](mailto:prem25.sorawit@gmail.com)
 
@@ -26,7 +27,7 @@ I work on applied machine learning and the software around it: the data pipeline
     <td width="50%" valign="top">
       <h3><a href="https://github.com/solicwe/Maintenance-ai-chatbot">Maintenance AI Chatbot</a></h3>
       <p><sub>Python · FastAPI · ChromaDB · RAG · 2026</sub></p>
-      <p>Built alone during a summer internship. A technician types an error code and gets the repair steps in Thai, with the manual pages it used. The public demo runs on made-up sample data.</p>
+      <p>Built during a summer internship, with guidance from a mentor. A technician types an error code and gets the repair steps in Thai, with the manual pages it used. The public demo runs on made-up sample data.</p>
       <a href="https://solicwe.github.io/Maintenance-ai-chatbot/">Live demo</a> · <a href="https://github.com/solicwe/Maintenance-ai-chatbot">Source</a>
     </td>
   </tr>
@@ -41,6 +42,21 @@ I work on applied machine learning and the software around it: the data pipeline
       <a href="https://solicwe.github.io/SmartBRIX/">Live demo</a> · <a href="https://github.com/solicwe/SmartBRIX">Source</a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://solicwe.github.io/Warhammer-Warband/"><img src="assets/warhammer.jpg" alt="Warhammer Warband battle screen"/></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/solicwe/Warhammer-Warband">Warhammer Warband</a></h3>
+      <p><sub>TypeScript · React · Vite · Vitest · 2026</sub></p>
+      <p>The Warhammer 40,000 tabletop war game on a phone: build an army from 23 factions and play a full battle against a computer opponent. About 1,200 tests run in CI.</p>
+      <a href="https://solicwe.github.io/Warhammer-Warband/">Live demo</a> · <a href="https://github.com/solicwe/Warhammer-Warband">Source</a>
+    </td>
+  </tr>
 </table>
 
-Earlier: BrainFit, a cognitive-care app for people with Alzheimer's (game screens, React Native), and a [grade calculator](https://tede-c7e37.web.app).
+## Competition
+
+Signal Guard, AI for Future Workforce Competition 2026 (True and Google). A team of three pitched an idea for flagging scam calls from SIM boxes and was one of 10 finalist teams in the Community and Society track. [More](https://solicwe.github.io/PORTFOLIO/Experience/ai-workforce-competition.html)
+
+Earlier: BrainFit, a cognitive-care app for people with Alzheimer's (game screens, React Native), and a [grade calculator](https://solicwe.github.io/TedE/).
