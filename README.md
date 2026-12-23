@@ -2,7 +2,6 @@
 
 Computer Engineering student at Srinakharinwirot University (Ongkharak, Nakhon Nayok), graduating in 2027.
 I work on applied machine learning and the software around it: the data pipeline and the screen someone actually uses.
-Looking for a Product Owner or Project Manager internship.
 
 [Portfolio](https://solicwe.github.io/PORTFOLIO/) · [LinkedIn](https://www.linkedin.com/in/sorawit-padungkul-0641bb383/) · [Email](mailto:prem25.sorawit@gmail.com)
 
